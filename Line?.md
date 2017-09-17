@@ -2,8 +2,11 @@
 SkyBnb, a clone of Airbnb, is a platform that allows users to rent out lodgings at specific dates around the world. The user may filter the results by inputing additional settings such as dates, price range, and more.
 
 **1. New Account Creation, login, and guest/demo login**
+
 **2. A production README**
+
 **3. Hosting on Heroku**
+
 **4. Spots **
 * Users can create spots (houses), view spots, and edit their own spots.
 * Adequate styling
