@@ -7,7 +7,7 @@ SkyBnb, a clone of Airbnb, is a platform that allows users to rent out lodgings 
 
 **3. Hosting on Heroku**
 
-**4. Spots **
+**4. Spots**
 * Users can create spots (houses), view spots, and edit their own spots.
 * Adequate styling
 * Smooth, bug-free navigation
