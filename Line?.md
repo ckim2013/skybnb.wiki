@@ -1,7 +1,4 @@
-# Blue Bird
+# MVP List
+Make an Airbnb Clone. 
 
-### July 31, 2017 App Academy Cohort
-Hello world 
-
-### FOOOBARRR?
-Foo Bar
+## YES
