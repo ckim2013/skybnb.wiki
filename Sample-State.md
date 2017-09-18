@@ -66,12 +66,12 @@
         }
       }
     },
-    reservations: {
+    bookings: {
       1: {
         id: 5,
         start_date: "2017-09-17",
         end_state: "2017-09-20",
-        reserver_id: 1,
+        booker_id: 1,
         lodging_id: 2,
         lodging: {
           address: "10 Redhill Circle, Tiburon, 94920, United States",
@@ -107,8 +107,9 @@
         name: "Chris Kim",
         image_url: "chrisisawesome.com",
         about: "I am an awesome person who lives in an awesome neighborhood!",
-        reservation_ids = [1]
-        // ^ Am I doing too much here? Maybe I can use this information in a selector to create an array of reservations. 
+        bookings_id = [1],
+        // ^ Am I doing too much here? Maybe I can use this information in a selector to create an array of bookings.
+        owned_lodgings_ids = [1]
       }
     }
   }
