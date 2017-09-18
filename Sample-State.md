@@ -67,7 +67,7 @@
       }
     },
     bookings: {
-      1: {
+      5: {
         id: 5,
         start_date: "2017-09-17",
         end_state: "2017-09-20",
@@ -85,7 +85,8 @@
       id: 2,
       name: "Foo Bar",
       image_url: "foobar@gmail.com",
-      about: "This is seriously foo bar."
+      about: "This is seriously foo bar.", 
+      owned_lodgings_id: [3,5]
     }
   },
   ui: {
