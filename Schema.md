@@ -47,3 +47,12 @@
 |  booker_id  |  integer |                    not null, foreign key, indexed                   |
 
 ## Reviews
+| Column Name | Datatype |        Details        |
+|:-----------:|:--------:|:---------------------:|
+|      id     |  integer | not null, primary key |
+|  created_at | datetime |        not null       |
+|  updated_at | datetime |        not null       |
+|    title    |  string  |        not null       |
+|     body    |   text   |        not null       |
+|  lodging_id |  integer | not null, foreign key |
+|  author_id  |  integer | not null, foreign key |
