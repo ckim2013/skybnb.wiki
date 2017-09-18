@@ -32,7 +32,7 @@
       lodging: state.entities.lodgings[state.ui.lodgingDisplay]
     })
     ```
-    - Note: Each lodging in the index will be a link that redirects to the display (show) of that one lodging. Most likely a `componentDidMount` and `componentWillReceiveProps` will be used. In `componentDidMount`, a thunk action will be used, getting back more detailed information for the one lodging in our global state. The action will hit the lodging reducer and ui reducer (to change the `lodgingDisplay` and loading).
+    - Note: Each lodging in the index will be a link that redirects to the display (show) of that one lodging. Most likely a `componentDidMount` and `componentWillReceiveProps` will be used. In `componentDidMount`, a thunk action will be used, getting back more detailed information for the one lodging in our global state. The action will hit the lodging reducer, reviews reducer, and ui reducer (to change the `lodgingDisplay` and loading).
     - Note: Maybe I can incorporate a button to delete or update the lodging if the lodging belongs to the current user.
 
 ## Reviews
