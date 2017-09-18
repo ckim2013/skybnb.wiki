@@ -12,7 +12,10 @@
 |    updated_at   | datetime |        not null       |
 |    image_url    |  string  |        not null       |
 |     address     |  string  |        not null       |
-|      about      |   text   |                       |
+|      about      |   text   |        not null       |
+- has_many lodgings
+- has_many reviews
+- has_many bookings
 
 ## `lodgings`
 
@@ -34,6 +37,9 @@
 |  bathrooms  |  integer |        not null        |
 |   check_in  |  string  |        not null        |
 |  amenities  |  string  | array true, default [] |
+- belongs_to owner (owner_id refers to users)
+- has_many bookings
+- has_many reviews
 
 ## Bookings
 | Column Name | Datatype |                               Details                               |
@@ -45,6 +51,8 @@
 |   end_date  |   date   | not null, not before start_date and cannot overlap with other dates |
 |  lodging_id |  integer |                    not null, foreign key, indexed                   |
 |  booker_id  |  integer |                    not null, foreign key, indexed                   |
+- belongs_to lodging
+- belongs_to booker (booker_id refers to users)
 
 ## Reviews
 | Column Name | Datatype |        Details        |
@@ -56,3 +64,5 @@
 |     body    |   text   |        not null       |
 |  lodging_id |  integer | not null, foreign key |
 |  author_id  |  integer | not null, foreign key |
+- belongs_to lodging
+- belongs_to author (author_id refers to users)
