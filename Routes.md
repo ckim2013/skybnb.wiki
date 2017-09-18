@@ -23,6 +23,7 @@
 - `GET api/:lodging_id/reviews` - Retrieves all of the reviews for a particular lodging.
 - `DELETE api/:lodging_id/reviews/:id` - Deletes a particular review.
 - `PATCH api/:lodging_id/reviews/:id` - Modifies an existing reviewer that the current user created.
+- `POST api/:lodgingId/reviews` - Creates a new review for a particular lodging. 
 
 *****
 
