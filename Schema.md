@@ -4,14 +4,14 @@
 |   Column Name   | Datatype |        Details        |
 |:---------------:|:--------:|:---------------------:|
 |        id       |  integer | not null, primary key |
-|       name      |  string  |   not null, indexed   |
+|    first_name   |  string  |   not null, indexed   |
+|    last_name    |  string  |   not null, indexed   |
 |      email      |  string  |   not null, indexed   |
 | password_digest |  string  |        not null       |
 |  session_token  |  string  |        not null       |
 |    created_at   | datetime |        not null       |
 |    updated_at   | datetime |        not null       |
 |    image_url    |  string  |        not null       |
-|     address     |  string  |        not null       |
 |      about      |   text   |        not null       |
 - has_many lodgings
 - has_many reviews
