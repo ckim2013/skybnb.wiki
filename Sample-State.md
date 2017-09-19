@@ -98,7 +98,7 @@
       userShowLoading: true,
     },
     errors: {
-      login: ["Incorrect Credentials"],
+      sessionErrors: ["Incorrect Credentials"],
       signup: ["Name cannot be blank"],
       newLodging: ["Room type cannot be blank"]
     },
