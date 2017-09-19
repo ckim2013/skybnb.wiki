@@ -9,7 +9,7 @@
         rate: 200,
         room_type: "shared",
         image_url: "latitude.com"
-        about: "Small but quaint place to live in.",
+        bio: "Small but quaint place to live in.",
         guests: 1,
         bedrooms: 1,
         beds: 1,
@@ -85,7 +85,7 @@
       id: 2,
       name: "Foo Bar",
       image_url: "foobar@gmail.com",
-      about: "This is seriously foo bar.", 
+      bio: "This is seriously foo bar.", 
       owned_lodgings_id: [3,5]
     }
   },
@@ -107,7 +107,7 @@
         id: 1,
         name: "Chris Kim",
         image_url: "chrisisawesome.com",
-        about: "I am an awesome person who lives in an awesome neighborhood!",
+        bio: "I am an awesome person who lives in an awesome neighborhood!",
         bookings_id = [1],
         // ^ Am I doing too much here? Maybe I can use this information in a selector to create an array of bookings.
         owned_lodgings_ids = [1]
