@@ -11,8 +11,8 @@
 |  session_token  |  string  |        not null       |
 |    created_at   | datetime |        not null       |
 |    updated_at   | datetime |        not null       |
-|    image_url    |  string  |        not null       |
-|       bio       |   text   |        not null       |
+|    image_url    |  string  |                       |
+|       bio       |   text   |                       |
 - has_many lodgings
 - has_many reviews
 - has_many bookings
