@@ -12,7 +12,7 @@
 |    created_at   | datetime |        not null       |
 |    updated_at   | datetime |        not null       |
 |    image_url    |  string  |        not null       |
-|      about      |   text   |        not null       |
+|       bio       |   text   |        not null       |
 - has_many lodgings
 - has_many reviews
 - has_many bookings
