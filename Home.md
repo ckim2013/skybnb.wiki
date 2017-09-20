@@ -1,4 +1,6 @@
-Welcome to the skybnb wiki (name subject to change)! Please take off your shoes before entering. 
+Welcome to the skybnb wiki (name subject to change)! 
+
+Please take off your shoes before entering [Skybnb](https://skybnb-fullstack.herokuapp.com). 
 
 # Skybnb Proposal
 * [MVP List](https://github.com/ckim2013/skybnb/wiki/mvp-list)
